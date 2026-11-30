@@ -5,6 +5,28 @@
    countdownTo (its start), countdownLabel ("Starts in") and liveLabel ("Happening now"). */
 window.ESPOUSAL_NEWS = [
   {
+    date: '2026-11-30',
+    tag: 'Launch',
+    project: 'Sobha City · Abu Dhabi',
+    title: 'The city unfolds — Sobha City Phase 2, EOI now open',
+    body: [
+      'The next chapter of Sobha City, Abu Dhabi is here. Sobha Realty has opened Expressions of Interest (EOI) for Phase 2: new waterfront apartments, villaments and expansive villa residences.',
+      'Apartments: 1 BR from AED 1.69M · 2 BR from AED 2.82M · 3 BR from AED 4.12M · 4 BR from AED 10.50M (EOI from AED 55,000).',
+      'Villaments: 3 BR from AED 6.23M · 4 BR from AED 10.86M (EOI from AED 210,000).',
+      'Villas: 3 BR + Majlis from AED 5.09M · 4 BR from AED 9.70M · 5 BR from AED 11.97M · 6 BR from AED 14.36M (EOI from AED 125,000).',
+      'Register with our team for first access and the official EOI steps.'
+    ],
+    terms: [
+      'Starting prices and EOI amounts as announced by Sobha Realty; subject to availability and change without notice. T&C apply.',
+      'EOI payments are made only to Sobha Realty’s official account — never to Espousal or any individual. Our advisor will confirm the official details with you.'
+    ],
+    video: 'video/2026-11-30-sobha-city-phase-2.mp4',
+    image: 'img/2026-11-30-sobha-city-phase-2-poster.jpg',
+    links: [{ label: 'See Phase 2 Prices', href: '/sobha-city/#phase-2' }, { label: 'Register Your EOI', href: '#talk' }],
+    ends: '2027-01-31T23:59:59+04:00',
+    noCountdown: true
+  },
+  {
     date: '2026-11-27',
     tag: 'Offer',
     project: 'Sobha SeaHaven',
