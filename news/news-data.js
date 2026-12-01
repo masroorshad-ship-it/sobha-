@@ -14,6 +14,7 @@ window.ESPOUSAL_NEWS = [
       'Apartments: 1 BR from AED 1.69M · 2 BR from AED 2.82M · 3 BR from AED 4.12M · 4 BR from AED 10.50M (EOI from AED 55,000).',
       'Villaments: 3 BR from AED 6.23M · 4 BR from AED 10.86M (EOI from AED 210,000).',
       'Villas: 3 BR + Majlis from AED 5.09M · 4 BR from AED 9.70M · 5 BR from AED 11.97M · 6 BR from AED 14.36M (EOI from AED 125,000).',
+      'Payment plan — 30% during construction, 70% on completion. Apartments: book with only 20%, then 5% at 12 months and 5% at 24 months. Villas & villaments: book with only 10%, then 5% each at 6, 12, 18 and 24 months.',
       'Register with our team for first access and the official EOI steps.'
     ],
     terms: [
