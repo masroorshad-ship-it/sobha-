@@ -5,6 +5,7 @@ The agent appends one entry per change it makes (newest at the top). Format:
 `YYYY-MM-DD HH:MM GST | action | entity (name, ID) | before → after | reason`
 
 ---
+2026-12-10 GST | no changes | review run | — | 1 live read (get_meta_campaign_details, 30d); live totals match the 11-11→11-15 cache, so delivery has been zero since ~11-15 while everything shows ACTIVE — no writes; see ads/reports/2026-12-10.md
 2026-12-07 GST | no changes | review run | — | 1 performance read; data still only to 2026-11-15 (22 days stale), campaign level — no writes; see ads/reports/2026-12-07.md
 2026-12-03 GST | no changes | review run | — | 1 performance read; data still only to 2026-11-15 (18 days stale), campaign level — no writes; see ads/reports/2026-12-03.md
 2026-11-30 GST | no changes | review run | — | 1 performance read; data only to 2026-11-15 (stale), campaign level — no writes; see ads/reports/2026-11-30.md
