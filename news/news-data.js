@@ -5,6 +5,26 @@
    countdownTo (its start), countdownLabel ("Starts in") and liveLabel ("Happening now"). */
 window.ESPOUSAL_NEWS = [
   {
+    date: '2026-12-15',
+    tag: 'Update',
+    project: 'Sobha City · Abu Dhabi',
+    title: 'Today is the day — Sobha City Phase 2 unit allocation has started',
+    body: [
+      'Unit allocation for Sobha City Phase 2, Abu Dhabi, opened today. Buyers chose their homes live on the allocation board, and the most popular units were taken quickly.',
+      'Waterfront apartments: 1 bedroom from AED 1.7 Million · 2 bedroom from AED 2.8 Million.',
+      'Payment plan — 30% during construction, 70% on completion. Speak to our team for the units still available.'
+    ],
+    terms: [
+      'Prices as announced by Sobha Realty; subject to availability and change without notice. T&C apply.',
+      'Payments are made only to Sobha Realty’s official account — never to Espousal or any individual.'
+    ],
+    video: 'video/2026-12-15-sobha-city-phase-2-allocation.mp4',
+    image: 'img/2026-12-15-sobha-city-phase-2-allocation.jpg',
+    links: [{ label: 'See Phase 2 Prices', href: '/sobha-city/#phase-2' }, { label: 'Ask for Available Units', href: '#talk' }],
+    ends: '2027-01-31T23:59:59+04:00',
+    noCountdown: true
+  },
+  {
     date: '2026-11-30',
     tag: 'Launch',
     project: 'Sobha City · Abu Dhabi',
