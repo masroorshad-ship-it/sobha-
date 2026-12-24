@@ -5,6 +5,7 @@ The agent appends one entry per change it makes (newest at the top). Format:
 `YYYY-MM-DD HH:MM GST | action | entity (name, ID) | before → after | reason`
 
 ---
+2026-12-24 GST | no changes | review run | — | 1 live read (get_meta_campaign_details, last_30d, hierarchy): campaign/ad set/2 ads still ACTIVE with zero delivery in 30 days (last ~2026-11-15, ~39 days); strict ad set age still 35–65 — no writes; see ads/reports/2026-12-24.md
 2026-12-21 GST | no changes | review run | — | 1 live read (get_meta_campaign_details, last_30d, hierarchy): campaign/ad set/2 ads still ACTIVE with zero delivery in 30 days (last ~2026-11-15, ~36 days); strict ad set age still 35–65 — no writes; see ads/reports/2026-12-21.md
 2026-12-17 GST | no changes | review run | — | 1 live read (get_meta_campaign_details, last_30d, hierarchy): campaign/ad set/2 ads all ACTIVE but zero delivery in 30 days (last ~2026-11-15, ~32 days); strict ad set age shows 35–65 vs 35–60 logged — no writes; see ads/reports/2026-12-17.md
 2026-12-14 GST | no changes | review run | — | live read (get_meta_campaign_details) failed twice with Meta transient error code 2; 1 cached performance read (30d) shows last delivery still 2026-11-15 (29 days) — no writes; see ads/reports/2026-12-14.md
