@@ -5,6 +5,7 @@ The agent appends one entry per change it makes (newest at the top). Format:
 `YYYY-MM-DD HH:MM GST | action | entity (name, ID) | before → after | reason`
 
 ---
+2026-12-31 GST | no changes | review run | — | 1 live read (get_meta_campaign_details, last_30d, hierarchy): campaign/ad set/2 ads still ACTIVE with no delivery in 30 days (last ~2026-11-15, ~46 days); strict ad set age still 35–65 — no writes; see ads/reports/2026-12-31.md
 2026-12-28 GST | no changes | review run | — | 1 live read (get_meta_campaign_details, last_30d, hierarchy): campaign/ad set/2 ads still ACTIVE with no delivery in 30 days (last ~2026-11-15, ~43 days); strict ad set age still 35–65 — no writes; see ads/reports/2026-12-28.md
 2026-12-24 GST | no changes | review run | — | 1 live read (get_meta_campaign_details, last_30d, hierarchy): campaign/ad set/2 ads still ACTIVE with zero delivery in 30 days (last ~2026-11-15, ~39 days); strict ad set age still 35–65 — no writes; see ads/reports/2026-12-24.md
 2026-12-21 GST | no changes | review run | — | 1 live read (get_meta_campaign_details, last_30d, hierarchy): campaign/ad set/2 ads still ACTIVE with zero delivery in 30 days (last ~2026-11-15, ~36 days); strict ad set age still 35–65 — no writes; see ads/reports/2026-12-21.md
